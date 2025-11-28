@@ -1,0 +1,117 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Portfolio | Your Name</title>
+  <style>
+    :root{
+      --bg:#0d1117;
+      --card:#161b22;
+      --accent:#4f9cff;
+      --text:#e6edf3;
+      --muted:#8b949e;
+      --radius:14px;
+      --max-w:960px;
+    }
+    *{box-sizing:border-box;margin:0;padding:0}
+    body{
+      background:var(--bg);
+      color:var(--text);
+      font-family:Inter,system-ui;
+      padding:30px 20px;
+      display:flex;justify-content:center;
+    }
+    .container{width:100%;max-width:var(--max-w)}
+
+    /* NAV */
+    nav{display:flex;justify-content:space-between;align-items:center;margin-bottom:40px}
+    nav h1{font-size:1.3rem}
+    nav a{color:var(--muted);text-decoration:none;margin-left:16px}
+    nav a:hover{color:var(--accent)}
+
+    /* HERO */
+    .hero{
+      display:flex;flex-direction:column;gap:10px;margin-bottom:40px;
+    }
+    .hero h2{font-size:2.2rem}
+    .hero p{color:var(--muted);max-width:620px;font-size:1.05rem}
+
+    /* PROJECTS */
+    .projects{
+      display:grid;grid-template-columns:repeat(auto-fit,minmax(280px,1fr));gap:20px;margin-top:12px;
+    }
+    .project{
+      background:var(--card);
+      border-radius:var(--radius);
+      padding:18px;
+      border:1px solid rgba(255,255,255,0.04);
+    }
+    .project h3{margin-bottom:6px;font-size:1.1rem}
+    .project p{color:var(--muted);font-size:0.95rem;margin-bottom:10px}
+    .project a{color:var(--accent);text-decoration:none}
+
+    /* ABOUT */
+    .about{background:var(--card);padding:20px;border-radius:var(--radius);margin-top:40px}
+    .about p{color:var(--muted);line-height:1.6}
+
+    /* CONTACT */
+    .contact{margin-top:40px}
+    .contact a{color:var(--accent)}
+
+    footer{margin-top:60px;color:var(--muted);text-align:center;font-size:0.9rem}
+  </style>
+</head>
+<body>
+  <div class="container">
+    <nav>
+      <h1>Your Name</h1>
+      <div>
+        <a href="#projects">Projects</a>
+        <a href="#about">About</a>
+        <a href="#contact">Contact</a>
+      </div>
+    </nav>
+
+    <section class="hero">
+      <h2>Hello, I'm Your Name 👋</h2>
+      <p>A web developer/designer who creates clean, modern, user-friendly digital experiences. I specialize in front-end design, responsive layouts, and smooth user interactions.</p>
+    </section>
+
+    <section id="projects">
+      <h2>Featured Projects</h2>
+      <div class="projects">
+        <div class="project">
+          <h3>Project One</h3>
+          <p>A brief description of your project. What it does, what tech you used, or the problem it solves.</p>
+          <a href="#">View project →</a>
+        </div>
+        <div class="project">
+          <h3>Project Two</h3>
+          <p>A short explanation about how this project works and why it’s cool.</p>
+          <a href="#">View project →</a>
+        </div>
+        <div class="project">
+          <h3>Project Three</h3>
+          <p>Another showcase item highlighting something you’re proud of.</p>
+          <a href="#">View project →</a>
+        </div>
+      </div>
+    </section>
+
+    <section id="about" class="about">
+      <h2>About Me</h2>
+      <p>I’m a developer/designer with a passion for creating polished web experiences. I enjoy building interfaces that feel intuitive, smooth, and modern. With experience in HTML, CSS, JavaScript, and UI/UX design, I focus on clean code and beautiful layouts.</p>
+    </section>
+
+    <section id="contact" class="contact">
+      <h2>Contact</h2>
+      <p>Want to work together? Reach out at <a href="mailto:you@example.com">you@example.com</a>.</p>
+    </section>
+
+    <footer>
+      © <script>document.write(new Date().getFullYear())</script> Your Name • Portfolio
+    </footer>
+  </div>
+</body>
+</html>
